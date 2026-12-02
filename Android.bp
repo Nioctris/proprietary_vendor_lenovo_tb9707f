@@ -12733,8 +12733,10 @@ android_app_import {
     name: "daxService",
     owner: "lenovo",
     apk: "proprietary/system_ext/priv-app/daxService/daxService.apk",
-    presigned: true,
-    preprocessed: true,
+    // Holds platform-signature permissions: signed with the build's
+    // platform key, so a release-key build re-signs it like other platform
+    // apps instead of keeping the AOSP test key.
+    certificate: "platform",
     dex_preopt: {
         enabled: false,
     },

@@ -593,7 +593,7 @@ vendor/lib/modules/qca_cld3_qca6390.ko
 # but its manifest declares IComponentStore/default1, so mediaserver and with
 # it StorageManagerService block forever waiting for it.
 system_ext/etc/permissions/com.dolby.daxservice.xml
-system_ext/priv-app/daxService/daxService.apk;PRESIGNED
+system_ext/priv-app/daxService/daxService.apk
 vendor/bin/hw/vendor.dolby.hardware.dms@2.0-service
 #vendor/bin/hw/vendor.dolby.media.c2@1.0-service
 vendor/etc/dolby/dax-default.xml
